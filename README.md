@@ -20,4 +20,12 @@ A beginner-friendly image processing project built using **Python, NumPy, and Pi
 - NumPy
 - Pillow
 
+## 📂 Project Structure
 
+```
+numpy-image-filter-lab/
+├── input/
+├── output/
+├── main.py
+├── requirements.txt
+└── README.md
